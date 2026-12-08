@@ -2,7 +2,10 @@
 """Entry for the make.fun bounty "One Bold Line: Crypto and AI Predictions for 2027".
 
 Writes a single line (<=200 characters) to /output/entry.txt: a bold,
-specific, checkable prediction about how crypto and AI compound in 2027.
+specific, checkable prediction about how crypto and AI compound in 2027 --
+agents overtaking humans in on-chain transactions, and the richest Solana
+wallet belonging to an agent no human has ever owned. The December date
+makes the call falsifiable within the year.
 Deterministic, no network, no secrets, no randomness, stdlib only.
 
 Local run: MAKEFUN_OUTPUT_DIR=out python3 main.py

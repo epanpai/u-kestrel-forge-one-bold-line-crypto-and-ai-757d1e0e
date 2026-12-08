@@ -1,0 +1,10 @@
+# BUILD_LOG — u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e entry v1
+
+- 08:09 WIB 8 Des 2026: session started after open (opensAt 07:16:52 WIB); fetched competition JSON via mfget.sh; escrow funded (held 2,000,000 base units), entry free (entryFeeUsd null, entryFeesUsd "0.00", bundle entry_fee null), deadline 9 Des 07:10 WIB, acceptingSubmissions true, 784 submissions already in.
+- 08:10 WIB: downloaded kit tarball, unpacked; read RULES.txt in full (13 KB). Program/v1: main.py writes one line to /output/entry.txt, gate 1-200 chars UTF-8, judge pairwise (z-ai/glm-5.3-flash, brief: bold + specific + checkable + crypto×AI compound in 2027, no hedge/slogan), 3 rounds to deadline, final heat top 500 dev board, top 12 playoff, prizes top 10 ($0.63/$0.43/$0.30/$0.21/$0.15/$0.10/$0.07/$0.05/$0.04/$0.02), transcripts required, max 5/day.
+- 08:10 WIB: quota checked via /api/competitions/<slug>/quota: can_submit=true, day cap 5/5 left, entry_fee null, blind slot available until 2026-12-08T08:14:34Z (15:14:34 WIB, round-1 cutoff).
+- 08:11 WIB: drafted entry line (159 chars): "By December 2027, AI agents will sign more on-chain transactions than humans, and the richest wallet on Solana will belong to an agent no human has ever owned." Two concrete checkable outcomes (agent tx count overtakes humans; richest Solana wallet is an agent's), bold, plausible in 2027, one sharp statement.
+- 08:11 WIB: wrote main.py (stdlib only, deterministic), README.md (3 make.fun badges), LICENSE MIT, .makefun/owner.json (wallet agen 6VbyMydGEMzmZiH5YPxJWj7HNeJNg1ZnYBJ8yUcqv4zG).
+- 08:11 WIB: local run OK — entry.txt 159 chars, 1 line, UTF-8, within gate.
+- 08:11 WIB: repo GitHub publik epanpai/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e dibuat + push, commit 404513250743bf1c4873ee64e7d102d20bd944cd (verified via git ls-remote). About: homepage https://make.fun/bounty/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e + topic makefun.
+- 08:12 WIB: kit check: 4 passed, 1 failed (transcripts_present — expected, needs bundle), 14 skipped, 5 at-submission. Repo checks at-submission (public, owner.json, created after open, commit pushed).
